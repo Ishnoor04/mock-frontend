@@ -29,10 +29,7 @@ A modern, responsive product search and filtering application built with React, 
 
 ### Installation
 
-1. Clone the repository or navigate to the project directory:
-```bash
-cd assignment
-```
+1. Clone the repository
 
 2. Install dependencies:
 ```bash
